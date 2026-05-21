@@ -1,0 +1,21 @@
+#tableId tbody tr {
+    cursor: pointer;
+}
+
+/*
+    ------------------------
+    Labels and hints
+    ------------------------
+*/
+
+.label {
+    /* add style rules here to change how the label appears */
+    margin: .75rem 0;
+}
+
+.hint {
+    /* add style rules here to change how the hint appears */
+    color: rgba(0, 0, 0, .65);
+    font-style: italic;
+    margin: .5rem 0;
+}
